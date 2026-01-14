@@ -1,0 +1,1263 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 6500px;
+}
+
+.header {
+    color: white;
+    width: 100%;
+    height: 55px;
+    position: fixed;
+    background-color: rgba(45, 45, 45, 0.6);
+    z-index: 50;
+}
+.list li {
+    display: inline-block;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+.list li a {
+    text-decoration: none;
+    position: relative;
+    color: white;
+    padding-bottom: 6px;
+    margin-right: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.header i {
+    float: left;
+    margin-left: 25px;
+    margin-right: 25px;
+    margin-top: 8px;
+    font-size: 37px;
+}
+
+.header input {
+    float: left;
+    margin-top: 14px;
+    margin-right: 330px;
+    width: 200px;
+    height: 30px;
+    border-radius: 20px;
+    position: relative;
+}
+
+.home {
+    width: 100%;
+    height: 100vh;
+    background-image: url(../images/klim-musalimov-8fQ6Zx2bSf4-unsplash.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+
+.header-search {
+    position: absolute;
+    margin-left: 70px;
+    margin-top: 14px;
+}
+
+#icon {
+    font-size: 15px;
+}
+
+#search {
+    padding-left: 40px;
+}
+
+.header-search i {
+    color: black;
+    font-size: 17px;
+}
+
+.list li a::after {
+    width: 0;
+    height: 2px;
+    content: "";
+
+    bottom: 0px;
+    left: 0;
+
+    background-color: #1787ff;
+    position: absolute;
+}
+
+.list li a:hover::after {
+    width: 100%;
+    transition: 0.5s;
+}
+
+.list li a:hover {
+    color: #1787ff;
+}
+
+.list-dropdown {
+    position: relative;
+}
+
+.dropdown {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    visibility: hidden;
+    opacity: 0;
+    background-color: rgba(45, 45, 45, 0.6);
+    margin-top: 8px;
+    border: 1px solid white;
+    border-radius: 15px;
+}
+
+.dropdown li a {
+    display: block;
+    color: white;
+}
+
+.list-dropdown:hover .dropdown {
+    color: black;
+    visibility: visible;
+    opacity: 1;
+    transform: 1s;
+}
+
+.home-overlay {
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.home-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 75%;
+    transform: translate( -50% , -50%);
+    text-align: center;
+}
+
+.home-title {
+    font-size: 50px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #F5F5F5;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.home-p {
+    padding: 20px 0px;
+    font-size: 16px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    letter-spacing: 2px;
+    color: rgb(216, 216, 216);
+}
+
+.home-btn {
+    width: 130px;
+    height: 50px;
+    border: 0;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 17px;
+    letter-spacing: 1px;
+}
+
+.home-btn2 {
+    margin-left: 3px;
+    color: white;
+    background-color: #1787ff;
+}
+
+.home-btn:hover {
+    opacity: 0.7;
+}
+
+.welcome {
+    width: 100%;
+    height: 120vh;
+}
+
+.welcome-title {
+    text-align: center;
+    padding-top: 80px;
+    text-transform: capitalize;
+    letter-spacing: 2px;
+    font-size: 25px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.top-title {
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 20px;
+    text-transform: capitalize;
+    letter-spacing: 2px;
+    font-size: 35px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.line {
+    margin: auto;
+    margin-top: -10px;
+    width: 150px;
+    height: 3px;
+    background-color: #1787ff;
+}
+
+.welcome-line {
+    margin: auto;
+    margin-top: 12px;
+    width: 150px;
+    height: 3px;
+    background-color: #1787ff;
+}
+
+.welcome-container {
+    width: 90%;
+    margin: auto;
+}
+
+.welcome-item {
+    width: 30%;
+    height: 280px;
+    float: left;
+    margin: auto;
+    padding: 10px 3px;
+    text-align: center;
+    margin-top: 50px;
+    border-radius: 20px;
+    position: relative;
+}
+
+.color {
+    width: 100%;
+    height: 100%;
+    background-color: #f3f8f6;
+    position: absolute;
+    z-index: -2;
+    border-radius: inherit;
+    top: 0;
+    left: 0;
+}
+
+.welcome-item2 {
+    margin: 50px 5%;
+}
+
+.welcome-item i {
+    font-size: 35;
+    color: #1787ff;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.welcome-item h2 {
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+    font-size: 25px;
+    color: #1787ff;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.welcome-item p {
+    color: rgb(25, 25, 25);
+    font-size: 17px;
+    margin-bottom: 5px;
+    letter-spacing: 0.8px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.welcome-item a {
+    color: #1787ff;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.welcome-item a i {
+    font-size: 20px;
+}
+
+.welcome-item a:hover {
+    color: #004793;
+}
+
+.welcome-item a:hover i {
+    color: #004793;
+}
+
+.welcome-item::before {
+    position: absolute;
+    content: "";
+
+    width: 0%;
+    height: 0%;
+
+    top: 0;
+    left: 0;
+
+    background-color: #1787ff53;
+    opacity: 0.3;
+    border-radius: 20px;
+    z-index: -1;
+}
+
+.welcome-item:hover::before {
+    width: 100%;
+    height: 100%;
+    transition: 2s;
+}
+
+.devices {
+    width: 100%;
+    height: 170vh;
+    background-color: rgb(238, 238, 238);
+}
+
+.devices-container {
+    width: 90%;
+    margin: auto;
+}
+
+.devices-item {
+    float: left;
+    margin-top: 30px;
+    text-align: center;
+    width: 30%;
+    height: 270px;
+    margin-bottom: 50px;
+    border-radius: 20px;
+    background-size: cover;
+    background-position: center;
+}
+
+.fa-heart:hover {
+    color: red;
+}
+
+.fa-apple-pay:hover {
+    color: #1787ff;
+}
+
+.devices-item1 {
+    background-image: url(../images/georgiy-lyamin-RRKIzrI1ZcY-unsplash.jpg);
+}
+
+.devices-item2 {
+    margin-right: 5%;
+    margin-left: 5%;
+    background-image: url(../images/georgiy-lyamin-EPrIRIEFY88-unsplash.jpg);
+}
+
+.devices-item3 {
+    background-image: url(../images/downloadmac.jfif);
+}
+
+.devices-item4 {
+    background-image: url(../images/AppleHomePodMini.jfif);
+}
+
+.devices-item5 {
+    margin-right: 5%;
+    margin-left: 5%;
+    background-image: url(../images/downloadapplewatch.jfif);
+}
+.devices-item6 {
+    background-image: url(../images/AirPods.jfif);
+}
+
+.devices-overlay {
+    width: 100%;
+    height: 100%;
+
+    top: 0;
+    left: 0;
+
+    background-color: rgba(0, 0, 0, 0.7);
+    opacity: 0;
+
+    border-radius: 20px;
+}
+
+.devices-overlay:hover {
+    opacity: 1;
+    transition: 2s;
+}
+
+.devices-overlay h2 {
+    color: white;
+    opacity: 0;
+    font-family: 'Poppins', sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    text-transform: uppercase; 
+    letter-spacing: 1px;
+    padding-top: 60px;
+}
+
+.devices-overlay:hover h2 {
+    opacity: 1;
+}
+
+.devices-overlay p {
+    color: white;
+    opacity: 0;
+    padding-top: 30px;
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 2px;
+}
+
+.devices-overlay:hover p {
+    opacity: 1;
+}
+
+.devices-overlay i {
+    margin-top: 30px;
+    font-size: 24px;
+    color: black;
+    background-color: white;
+    width: 50px;
+    height: 30px;
+    line-height: 30px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.offer {
+    width: 100%;
+    height: 150vh;
+    position: relative;
+}
+
+.offer-overlay {
+    position: absolute;
+
+    width: 0;
+    height: 0;
+
+    top: 0;
+    left: 0;
+
+    background-color: #66affd72;
+}
+
+.offer-container {
+    width: 90%;
+    margin: auto;
+}
+
+.offer-item {
+    float: left;
+    margin-top: 30px;
+    padding-top: 8px;
+    text-align: center;
+    width: 30%;
+    height: 200px;
+    margin-bottom: 50px;
+    border-radius: 15px;
+    position: relative;
+}
+
+.offer-item1 {
+    float: left;
+}
+
+.offer-item2 {
+    margin-right: 5%;
+    margin-left: 5%;
+    float: left;
+}
+
+.offer-item3 {
+    float: left;
+}
+
+.offer-item4 {
+    float: left;
+}
+
+.offer-item5 {
+    margin-right: 5%;
+    margin-left: 5%;
+    float: left;
+}
+
+.offer-item6 {
+    float: left;
+}
+
+.offer-item i {
+    float: left;
+    color: #1787ff;
+    font-size: 40px;
+    margin-top: 20px;
+    margin-left: 15px;
+    position: relative;
+}
+
+.offer-item h2 {
+    text-align: left;
+    font-size: 20px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    margin-left: 80px;
+    position: absolute;
+    color: #1787ff;
+    width: 200px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.offer-item p {
+    margin-top: 80px;
+    margin-left: 80px;
+    text-align: left;
+    width: 200px;
+    color: rgb(36, 36, 36);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.offer-item::after {
+    position: absolute;
+    content: "";
+
+    top: 0;
+    left: 0;
+
+    width: 0;
+    height: 0;
+
+    opacity: 0.3;
+    background-color: #1787ff53;
+    border-radius: 15px;
+    z-index: -1;
+}
+
+.offer-item:hover::after {
+    width: 100%;
+    height: 100%;
+    transition: 2s;
+}
+
+.offer-item:hover p {
+    color: rgb(58, 58, 58);
+    transition: 2s;
+}
+
+.choose {
+    width: 100%;
+    height: 120vh;
+    background-color: rgb(238, 238, 238);
+}
+
+.choose-title {
+    margin-left: 70px;
+    padding-top: 100px;
+    text-transform: capitalize;
+    letter-spacing: 2px;
+    font-size: 30px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.choose-line {
+    margin-top: 12px;
+    margin-left: 70px;
+    width: 150px;
+    height: 2px;
+    background-color: #1787ff;
+}
+
+.choose-p {
+    margin-top: 40px;
+    margin-left: 70px;
+    width: 600px;
+    font-size: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(58, 58, 58);
+}
+
+.choose-list {
+    margin-left: 70px;
+    margin-top: 40px;
+    list-style: none;
+}
+
+.choose-list li {
+    margin-bottom: 30px;
+    margin-left: 20px;
+    font-size: 15px;
+    color: rgb(76, 76, 76);
+    letter-spacing: 1px;
+    position: relative;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.choose-list i {
+    color: #1787ff;
+    position: absolute;
+}
+
+.choose-img {
+    width: 350px;
+    height: 400px;
+    margin-left: 800px;
+    margin-top: -360px;
+    position: relative;
+}
+
+.choose-img1 {
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+    background-size: cover;
+    background-position: center;
+    background-image: url(../images/dennis-brendel-qygEOi4JS0A-unsplash.jpg);
+}
+
+.choose-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.choose-overlay i {
+    color: white;
+    font-size: 35px;
+    margin-left: 85%;
+    margin-top: 55%;
+    cursor: pointer;
+}
+
+.choose-overlay:hover {
+    opacity: 1;
+    transition: 1s;
+}
+
+.choose-circles {
+    width: 300px;
+    margin-top: 10px;
+    margin-left: 130px;
+}
+
+.choose-img .c {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    display: inline-block;
+    background-color: rgb(91, 91, 91);
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.choose-img .c1 {
+    background-color: #1787ff;
+}
+
+.choose-img .c:hover {
+    background-color: #1787ff;
+}
+
+.background-image1 {
+    width: 100%;
+    height: 60vh;
+    background-attachment: fixed;
+    background-image: url(../images/pexels-irfhkmz-221712119-28669444.jpg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    z-index: -2;
+}
+
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.background-image1 .container {
+    width: 90%;
+    margin: auto;
+}
+
+.background-image1 .item {
+    width: 25%;
+    margin-top: 150px;
+    float: left;
+    text-align: center;
+}
+
+.background-image1 .item i {
+    color: #1787ff;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.background-image1 .item h2 {
+    color: white;
+    margin-bottom: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.background-image1 .item p {
+    color: rgb(224, 224, 224);
+    letter-spacing: 1px;
+    font-size: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.pricing {
+    width: 100%;
+    height: 150vh;
+}
+
+.pricing-title {
+    text-align: center;
+    padding-top: 120px;
+    padding-bottom: 20px;
+    text-transform: capitalize;
+    letter-spacing: 2px;
+    font-size: 35px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.pricing-line {
+    margin: auto;
+    margin-top: -10px;
+    width: 150px;
+    height: 3px;
+    background-color: #1787ff;
+}
+
+.pricing-container {
+    width: 80%;
+    margin: auto;
+}
+
+.pricing-item {
+    width: 30%;
+    height: 380px;
+    float: left;
+    text-align: center;
+    margin-top: 50px;
+    padding-top: 10px;
+    position: relative;
+    border-radius: 15px;
+    z-index: 5;
+}
+
+.pricing-item2 {
+    margin-right: 5%;
+    margin-left: 5%;
+}
+
+.pricing-item .device-name  {
+    margin-top: 20px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.pricing-item ul {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.pricing-item li {
+    color: rgb(65, 65, 65);
+    list-style: none;
+    margin-bottom: 10px;
+    font-size: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.pricing-item .circle {
+    margin-bottom: 30px;
+    text-align: center;
+    margin: auto;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-color: white;
+    border: 2px solid #1787ff;
+}
+
+.pricing-item .circle-title {
+    margin-top: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.pricing-item p {
+    color: rgb(50, 50, 50);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.pricing-item button {
+    width: 140px;
+    height: 40px;
+    border-radius: 15px;
+    border: 0;
+    font-size: 15px;
+    color: white;
+    cursor: pointer;
+    background-color: #1787ff;
+}
+
+.pricing-item button:hover {
+    background-color: #004793;
+    transition: 2s;
+}
+
+.pricing-item::after {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: #50a2fb1e;
+    opacity: 0;
+    border-radius: 15px;
+    z-index: -1;
+}
+
+.pricing-item:hover::after {
+    width: 100%;
+    height: 100%;
+    opacity: 1;
+    transition: 2s;
+}
+
+.background-image2 {
+    width: 100%;
+    height: 60vh;
+    background-attachment: fixed;
+    background-image: url(../images/ase-t5a2H-WuVfI-unsplash.jpg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    z-index: -2;
+}
+
+.background-image2 .container {
+    width: 90%;
+    margin: auto;
+}
+
+.background-image2 .info {
+    float: left;
+    width: 40%;
+    color: white;
+    margin: auto;
+    margin: 85px 50px;
+}
+
+.background-image2 .info1 {
+    margin-right: 5%;
+} 
+
+.background-image2-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    z-index: -1;
+
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.info-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    position: relative;
+    background-size: cover;
+    border: 0.5px solid white;
+    background-position: center;
+}
+
+.info1-img {
+    background-image: url(../images/irena-carpaccio-30HSHcYAwcE-unsplash.jpg);
+}
+
+.info2-img {
+    background-image: url(../images/shawn-n3HyNFMyDVY-unsplash.jpg);
+}
+
+.background-image2 .person {
+    position: relative;
+    margin-bottom: 25px;
+    margin-left: 120px;
+    margin-top: 20px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.info .title-name {
+    margin-bottom: 10px;
+    font-size: 30px;
+    letter-spacing: 1px;
+    margin-top: -100px;
+}
+
+.person {
+    position: absolute;
+    z-index: 3;
+}
+
+.info .title-job {
+    font-size: 17px;
+    color: #1787ff;
+    letter-spacing: 1px;
+}
+
+.info p {
+    margin-top: 30px;
+    margin-left: 10px;
+    letter-spacing: 1px;
+    font-family:Arial, Helvetica, sans-serif;
+    color: rgb(228, 228, 228);
+    z-index: 5;
+}
+
+.team {
+    width: 100%;
+    height: 120vh;
+}
+
+.team-title {
+    text-align: center;
+    padding-top: 130px;
+    padding-bottom: 20px;
+    text-transform: capitalize;
+    letter-spacing: 2px;
+    font-size: 35px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.team-line {
+    margin: auto;
+    margin-top: -10px;
+    width: 150px;
+    height: 3px;
+    background-color: #1787ff;
+}
+
+.team-container {
+    width: 90%;
+    margin: auto;
+}
+
+.team-item {
+    width: 30%;
+    height: 400px;
+    float: left;
+    margin: auto;
+    text-align: center;
+    margin-top: 60px;
+    padding-top: 30px;
+    border-radius: 15px;
+    position: relative;
+    z-index: 1;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.team-item2 {
+    margin-right: 5%;
+    margin-left: 5%;
+}
+
+.team-item h2 {
+    margin-top: 20px;
+    font-size: 25px;
+    color: #1787ff;
+    letter-spacing: 1px;
+}
+
+.team-item p {
+    margin-top: 20px;
+    font-size: 15px;
+    letter-spacing: 1px;
+    color: rgb(45, 45, 45);
+}
+
+.team-overlay {
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    padding-top: 8px;
+    opacity: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.team-overlay .fa-brands:hover {
+    font-size: 30;
+}
+
+.fa-linkedin:hover {
+    color: #1787ff;
+}
+
+.fa-whatsapp:hover {
+    color: rgb(0, 214, 0);
+}
+
+.fa-instagram:hover {
+    color: rgb(232, 0, 97);
+}
+
+.team-img {
+    width: 85%;
+    height: 250px;
+    z-index: 5;
+    margin: auto;
+    border-radius: 15px;
+    background-size: cover;
+    background-position: center;
+}
+
+.team-img1 {
+    background-image: url(../images/jotform-5qlq1ZcMQ9k-unsplash.jpg);
+}
+
+.team-img2 {
+    background-image: url(../images/vitaly-gariev-e8qG-8oh0pQ-unsplash.jpg);
+}
+
+.team-img3 {
+    background-image: url(../images/vitaly-gariev-W8FvUgCLO6U-unsplash.jpg);
+}
+
+.team-item:hover .team-overlay {
+    opacity: 1;
+    transition: 2s;
+}
+
+.team-overlay a {
+    display: block;
+    font-size: 22px;
+    width: 40px;
+    height: 50px;
+    margin-left: auto;
+    cursor: pointer;
+    z-index: 5;
+} 
+
+.team-overlay i {
+    line-height: 40px;
+    color: white;
+}
+
+.team-item::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+    border-radius: 15px;
+    z-index: -1;
+    background-color: #50a2fb1e;
+}
+
+.team-item:hover::before {
+    width: 100%;
+    height: 100%;
+    transition: 2s;
+}
+
+.news {
+    width: 100%;
+    height: 180vh;
+}
+
+.news-container {
+    width: 90%;
+    margin: auto;
+}
+
+.news-item {
+    width: 30%;
+    height: 530px;
+    float: left;
+    margin: auto;
+    text-align: center;
+    margin-top: 60px;
+    padding: 30px 10px;
+    border-radius: 15px;
+    position: relative;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.news-item2 {
+    margin-right: 5%;
+    margin-left: 5%;
+}
+
+.news-img {
+    width: 85%;
+    height: 250px;
+    z-index: 5;
+    margin: auto;
+    border-radius: 15px;
+    background-size: cover;
+    background-position: center;
+}
+
+.news-img1 {
+    background-image: url(../images/bruce-mars-8YG31Xn4dSw-unsplash.jpg);
+}
+
+.news-img2 {
+    background-image: url(../images/armin-narimani-9Y5kAd6TdVs-unsplash.jpg);
+}
+
+.news-img3 {
+    background-image: url(../images/loren-cutler-TnFMcv4Ed5Y-unsplash.jpg);
+}
+
+.news-item h2 {
+    margin-top: 25px;
+    font-size: 20px;
+    color: #1787ff;
+}
+
+.news-item p {
+    margin-top: 15px;
+    font-size: 15px;
+    letter-spacing: 1px;
+    color: rgb(45, 45, 45);
+}
+
+.news-icons {
+    margin-top: 20px;
+    text-align: center;
+    width: 90%;
+    text-align: center;
+    display: inline-block;
+}
+
+.icon {
+    float: left;
+    width: 30%;
+    text-align: center;
+}
+
+.icon2 {
+    margin: 0px 5%;
+}
+
+.icon:hover .fa {
+    color: #004187;
+}
+
+.fa {
+    color: #1787ff;
+}
+
+.news-link {
+    color: #1787ff;
+    display: block;
+    margin-top: 30px;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.news-link:hover  {
+    color: #004187;
+}
+
+.news-item::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+    border-radius: 15px;
+    z-index: -1;
+    background-color: rgba(211, 211, 255, 0.4);
+}
+
+.news-item:hover::before {
+    width: 100%;
+    height: 100%;
+    transition: 2s;
+}
+
+.footer {
+    width: 100%;
+    height: 60vh;
+    padding-top: 25px;
+    background-color: rgb(238, 238, 238);;
+}
+
+.footer-img {
+    width: 220px;
+    height: 150px;
+    margin: auto;
+    border-radius: 15px;
+    background-size: cover;
+    background-position: center;
+    background-image: url(../images/willian-justen-de-vasconcellos-a-t0M1H0ImM-unsplash.jpg);
+}
+
+.footer-icons {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 35px;
+    letter-spacing: 5px;
+}
+
+.footer-icons i {
+    color: gray;
+}
+
+#facebook:hover {
+    color: #004793;
+}
+
+#twitter:hover {
+    color: #1787ff;
+}
+
+#youtube:hover {
+    color: rgb(254, 0, 0);
+}
+
+#instagram:hover {
+    color: rgb(232, 0, 97);
+}
+
+#github:hover {
+    color: black;
+}
+
+#linkedin:hover {
+    color: #004793;
+}
+
+.footer-copyright {
+    text-align: center;
+    margin-top: 20px;
+    color: rgb(44, 44, 44);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
